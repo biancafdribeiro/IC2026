@@ -1,4 +1,8 @@
+# Ambientes virtuais e cache do Python
 venv/
 .venv/
 __pycache__/
 *.pyc
+
+# Ignorar TODOS os dados gerados pelo experimento (Vídeos, Fotos, CSVs e JSONs)
+dados/
