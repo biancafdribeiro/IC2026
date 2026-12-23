@@ -202,6 +202,6 @@ Para alinhar os intervalos, o script usa a emoção mais frequente do sistema em
 ## Autoria
 
 - **Bianca Fonseca Dantas Ribeiro**, graduanda em Tecnologia em Análise e Desenvolvimento de Sistemas, IFSP Campus Cubatão. Pesquisadora voluntária PIVICT.
-- **Nelson Nascimento Júnior**, orientador, IFSP Campus Cubatão.
+- **Doutor Nelson Nascimento Júnior**, orientador, IFSP Campus Cubatão.
 
 Artigo relacionado: *Framework para Inferência de Estados Afetivo-Epistêmicos em Ambientes de Aprendizagem: Desenvolvimento e Teste Preliminar*, 17º CONICT 2026.
