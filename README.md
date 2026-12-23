@@ -2,7 +2,7 @@
 
 Framework computacional preliminar para inferência de estados afetivo-epistêmicos (confusão, tédio, sonolência e surpresa) em ambientes de aprendizagem, a partir de uma webcam convencional. Desenvolvido como projeto de Iniciação Científica no IFSP, Campus Cubatão.
 
-> **Status:** protótipo de pesquisa. Os resultados são técnicos e preliminares. O sistema **não foi validado com participantes independentes** e não deve ser usado para avaliar estudantes.
+> **Status:** protótipo de pesquisa. Os resultados são técnicos e preliminares. O sistema **não foi validado com participantes independentes**.
 
 ## Sumário
 
@@ -18,7 +18,6 @@ Framework computacional preliminar para inferência de estados afetivo-epistêmi
 - [Comparação com gabarito](#comparação-com-gabarito)
 - [Limitações conhecidas](#limitações-conhecidas)
 - [Privacidade e dados](#privacidade-e-dados)
-- [Licença](#licença)
 - [Autoria](#autoria)
 
 ## Visão geral
@@ -201,10 +200,6 @@ Para alinhar os intervalos, o script usa a emoção mais frequente do sistema em
 
 - Não versione vídeos, imagens, CSVs de sessões reais nem perfis de calibração. Esses arquivos contêm dados biométricos de participantes. O `.gitignore` já exclui essas pastas.
 - Pesquisas com participantes humanos exigem aprovação do Comitê de Ética em Pesquisa e atenção à LGPD. Os dados do projeto atual foram produzidos pelo próprio autor.
-
-## Licença
-
-[Definir a licença antes de publicar. Verifique se o projeto foi aprovado com licença MIT, como previsto no plano original.]
 
 ## Autoria
 
