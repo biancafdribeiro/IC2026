@@ -191,8 +191,6 @@ Para alinhar os intervalos, o script usa a emoção mais frequente do sistema em
 - **Surpresa:** a regra exige abertura da boca, por isso surpresa sem essa abertura não é detectada.
 - **Sonolência:** é medida pela abertura vertical do olho, que também muda com sorriso e com a expressão de olhos semicerrados.
 - **Sobrancelha:** a medida usa a pálpebra como referência, então o fechamento do olho também altera o sinal.
-- **Orientação da cabeça:** pitch e roll têm descontinuidades próximas de ±180°. A visualização aplica um deslocamento, mas os valores brutos são gravados.
-- **Calibração:** pode variar entre gravações da mesma pessoa, com diferença maior que o limiar da regra de confusão.
 - **Desempenho:** cerca de 10 quadros por segundo em hardware sem GPU dedicada. Latência e FPS não foram medidos de forma sistemática.
 - **Iluminação:** sensibilidade do MediaPipe a variações de luz.
 
