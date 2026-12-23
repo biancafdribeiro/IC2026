@@ -6,3 +6,7 @@ __pycache__/
 
 # Ignorar TODOS os dados gerados pelo experimento (Vídeos, Fotos, CSVs e JSONs)
 dados/
+
+# Ignorar pastas de cache do editor de código
+.idea/
+.sfdx/

@@ -1,0 +1,30 @@
+Tempo_inicio;Tempo_fim;Estado;Observacao
+0;1;neutro;
+1;2;neutro;
+2;3;neutro;
+3;4;neutro;
+4;5;confusao;
+5;6;confusao;
+6;7;confusao;
+7;8;confusao;
+8;9;neutro;
+9;10;neutro;
+10;11;surpresa;sem boca aberta, apenas sobrancelhas
+11;12;surpresa;sem boca aberta, apenas sobrancelhas
+12;13;surpresa;sem boca aberta, apenas sobrancelhas
+13;14;surpresa;sem boca aberta, apenas sobrancelhas
+14;15;neutro;
+15;16;sono;
+16;17;sono;
+17;18;sono;
+18;19;sono;
+19;20;sono;
+20;21;neutro;
+21;22;tedio;
+22;23;tedio;
+23;24;tedio;
+24;25;tedio;
+25;26;tedio;
+26;27;neutro;
+27;28;neutro;
+28;29;neutro;

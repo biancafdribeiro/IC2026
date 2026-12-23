@@ -1,0 +1,6 @@
+# Versões usadas no desenvolvimento. Não atualize o MediaPipe: versões mais recentes
+# removem mp.solutions, usada pelo projeto.
+mediapipe==0.10.9
+opencv-python==4.13.0.92
+numpy
+pandas
